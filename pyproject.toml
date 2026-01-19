@@ -1,0 +1,11 @@
+[project]
+name = "anthem-ny-ppo-extractor"
+version = "1.0.0"
+description = "Extract Anthem NY PPO URLs from Transparency in Coverage index file"
+requires-python = ">=3.8"
+dependencies = [
+    "ijson>=3.2.0",
+]
+
+[project.scripts]
+extract = "serif:main"
